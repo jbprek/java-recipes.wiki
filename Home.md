@@ -1,1 +1,3 @@
-Welcome to the java-recipes wiki!
+# Java Recipes
+## [Streams](Streams)
+
